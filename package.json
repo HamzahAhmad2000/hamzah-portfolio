@@ -1,0 +1,19 @@
+{
+  "name": "hamzah-ahmad-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check:layout": "node tools/layout.mjs && node tools/reader-layout.mjs",
+    "test": "node tools/check.mjs",
+    "book": "node tools/render.mjs && python3 tools/finish.py",
+    "check:accessibility": "node tools/accessibility.mjs",
+    "check": "npm run build && npm test && npm run check:layout && npm run check:accessibility",
+    "check:browsers": "node tools/engines.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.63.0",
+    "sharp": "^0.34.3"
+  }
+}

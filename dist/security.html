@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security engineering — Hamzah Ahmad</title>
+<meta name="description" content="From alert investigations and automation to a proposed master’s project on permission limits for AI code reviewers.">
+<meta name="theme-color" content="#fff9e9">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/story.css">
+<script src="assets/motion.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body class="story">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-hd" id="home"><div class="inner wrap">
+    <a class="brand" href="index.html#home" aria-label="HA! Hamzah Ahmad home"><span class="logo" aria-hidden="true">HA<span>!</span></span></a>
+    <nav id="navigation" aria-label="Portfolio">
+      <a href="index.html#home" data-nav="home">home<svg class="streak" preserveAspectRatio="none" viewBox="0 0 200 30" aria-hidden="true"><path d="M2 9 195 4 92 9 194 8 199 13 48 23 105 20 6 26 61 18 0 18 25 12Z" fill="currentColor"/></svg></a><a href="index.html#projects" data-nav="projects">projects<svg class="streak" preserveAspectRatio="none" viewBox="0 0 200 30" aria-hidden="true"><path d="M2 9 195 4 92 9 194 8 199 13 48 23 105 20 6 26 61 18 0 18 25 12Z" fill="currentColor"/></svg></a><a href="index.html#research" data-nav="research" aria-current="location">research<svg class="streak" preserveAspectRatio="none" viewBox="0 0 200 30" aria-hidden="true"><path d="M2 9 195 4 92 9 194 8 199 13 48 23 105 20 6 26 61 18 0 18 25 12Z" fill="currentColor"/></svg></a><a href="index.html#about" data-nav="about">about<svg class="streak" preserveAspectRatio="none" viewBox="0 0 200 30" aria-hidden="true"><path d="M2 9 195 4 92 9 194 8 199 13 48 23 105 20 6 26 61 18 0 18 25 12Z" fill="currentColor"/></svg></a><a href="index.html#contact" data-nav="contact">contact<svg class="streak" preserveAspectRatio="none" viewBox="0 0 200 30" aria-hidden="true"><path d="M2 9 195 4 92 9 194 8 199 13 48 23 105 20 6 26 61 18 0 18 25 12Z" fill="currentColor"/></svg></a>
+    </nav>
+    <div class="nav-actions"><a class="btn pdf-link" href="Hamzah_Ahmad_Graduate_Portfolio_2027.pdf" download><svg class="icon icon-download" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Download PDF</span></a>
+    <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><svg class="icon icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg class="icon icon-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  </div><div class="progress"></div></header>
+  <main class="wrap" id="main" style="--tint:#fe8b75">
+    <article>
+      <div class="story-hero bordered hero-security">
+        <div class="story-art"><img src="assets/art/security.webp" alt="" fetchpriority="high" decoding="async"></div>
+        <div class="story-title">
+          <div class="eyeline"><a href="index.html#research">research</a> / Practice & proposed research</div>
+          <h1>Security engineering</h1>
+          <p>An assistant that reviews code needs access to the systems it checks. My proposed master’s research asks how to give it enough access to help and how to test that limit.</p>
+          <div class="tools-used"><span>Sanwa Comtec</span><span>TryHackMe</span><span>Secure SDLC</span><span>Multi-agent systems</span></div>
+          
+        </div>
+      </div>
+      <nav class="jump" aria-label="In this story"><a href="#operations">From an alert to its cause</a><a href="#verification">What should a code reviewer check?</a><a href="#proposal">Who checks the reviewers?</a></nav>
+      <div class="reading">
+      <section class="story-block sheet-16" id="operations">
+        <div class="row-title"><h2 class="display">From an alert to its cause</h2><span class="rule"><svg class="swish" viewBox="0 0 225 23" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 224 1 46 10 221 9 0 14ZM0 21l183-5L0 18Z" fill="currentColor"/></svg></span></div>
+        <div class="story-body"><div class="byline"><span>Southeast Business Group</span><span>Assigned to Sanwa Comtec</span><span>Three TryHackMe learning paths</span><span>130 h 02 min of coursework</span></div>
+<div class="strip grid-3"><div class="note "><h3>StrikeReady</h3><p>I trace events from a security tool through the integration that raises an alert. Recreating events in a controlled test environment helps me check which step a remediation playbook should address.</p></div><div class="note "><h3>Fortra Automate</h3><p>Supporting automation users led me to build a Python and BeautifulSoup indexer. It collected 488 Japanese knowledge articles into structured CSV and JSON files for easier lookup.</p></div><div class="note "><h3>JanusCyber</h3><p>Exposure to IoT and operational technology protection brought me back to the operating system, network and device behaviours behind each alert.</p></div></div>
+<div class="gallery certificates count-3"><figure class="capture " data-id="thm-pre-security">
+    <a class="photo" aria-label="Enlarge Pre Security" href="assets/images/thm-pre-security.webp" data-image>
+      <img loading="lazy" src="assets/images/thm-pre-security.webp" alt="Pre Security. 17 Jun 2026 · 19 h 10 minTHM-SHOKFS57BW">
+      <span class="enlarge"><svg class="icon icon-zoom" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span>
+    </a>
+    <figcaption><strong>Pre Security</strong><span class="sep"> · </span>17 Jun 2026 · 19 h 10 min<br>THM-SHOKFS57BW</figcaption>
+  </figure><figure class="capture " data-id="thm-cyber-101">
+    <a class="photo" aria-label="Enlarge Cyber Security 101" href="assets/images/thm-cyber-101.webp" data-image>
+      <img loading="lazy" src="assets/images/thm-cyber-101.webp" alt="Cyber Security 101. 21 Jul 2026 · 45 h 23 minTHM-KOAFLPGV47">
+      <span class="enlarge"><svg class="icon icon-zoom" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span>
+    </a>
+    <figcaption><strong>Cyber Security 101</strong><span class="sep"> · </span>21 Jul 2026 · 45 h 23 min<br>THM-KOAFLPGV47</figcaption>
+  </figure><figure class="capture " data-id="thm-soc-level-1">
+    <a class="photo" aria-label="Enlarge SOC Level 1" href="assets/images/thm-soc-level-1.webp" data-image>
+      <img loading="lazy" src="assets/images/thm-soc-level-1.webp" alt="SOC Level 1. 18 Aug 2026 · 65 h 29 minTHM-H2QTI7BYJV">
+      <span class="enlarge"><svg class="icon icon-zoom" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span>
+    </a>
+    <figcaption><strong>SOC Level 1</strong><span class="sep"> · </span>18 Aug 2026 · 65 h 29 min<br>THM-H2QTI7BYJV</figcaption>
+  </figure></div>
+<p class="standfirst">Coursework spans networking, Linux, Windows, cryptography, SIEM triage, threat intelligence and incident response.</p></div>
+        
+      </section><section class="story-block sheet-17" id="verification">
+        <div class="row-title"><h2 class="display">What should a code reviewer check?</h2><span class="rule"><svg class="swish" viewBox="0 0 225 23" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 224 1 46 10 221 9 0 14ZM0 21l183-5L0 18Z" fill="currentColor"/></svg></span></div>
+        <div class="story-body"><p class="standfirst">I keep returning to the same question across projects. If a user’s role, organisation or consent changes, which parts of the system know about it?</p>
+<div class="table-wrap defence" tabindex="0" role="region" aria-label="Security decisions across the software lifecycle">
+  <table><caption>Security decisions across the software lifecycle</caption><thead><tr><th scope="col">Concern</th><th scope="col">What I used</th><th scope="col">What a reviewer should ask</th></tr></thead>
+  <tbody><tr><th scope="row">Identity</th><td data-field="What I used">SSO, MFA, passkeys, hashed MCP keys and signed WebSocket tokens</td><td data-field="What a reviewer should ask">Does a revoked account lose access while a token is still valid?</td></tr><tr><th scope="row">Organisation and role</th><td data-field="What I used">Tenant checks, role hierarchy, permission subsets and private internal APIs</td><td data-field="What a reviewer should ask">Could one organisation affect another, or delegate a privilege it lacks?</td></tr><tr><th scope="row">AI tools</th><td data-field="What I used">Read-only sources, preview contracts, separate API checks and credential redaction</td><td data-field="What a reviewer should ask">Can the assistant suggest a change without gaining the power to commit it?</td></tr><tr><th scope="row">Consent and audit</th><td data-field="What I used">Signed recording policy, encryption, audit logs and scheduled data-request reviews</td><td data-field="What a reviewer should ask">Can the team show what the caller agreed to, what changed and why?</td></tr></tbody></table>
+</div>
+<div class="paired "><div class="note "><h3>A gap in a small change</h3><p>An AI-generated patch can look reasonable on its own while introducing an unsafe default, a dependency risk or a missing check between services. A reviewer needs context from the surrounding architecture.</p></div><div class="note tint"><h3>A limit on the reviewer</h3><p>A code-review agent also touches sensitive information. I want to test narrow capabilities, read-only access and secret filtering, then measure how much they cost in time, tokens and missed findings.</p></div></div>
+<div class="site-only"><p class="standfirst">My proposed research would turn those questions into tests that run as code changes.</p></div></div>
+        
+      </section><section class="story-block sheet-20" id="proposal">
+        <div class="row-title"><h2 class="display">Who checks the reviewers?</h2><span class="rule"><svg class="swish" viewBox="0 0 225 23" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 224 1 46 10 221 9 0 14ZM0 21l183-5L0 18Z" fill="currentColor"/></svg></span></div>
+        <div class="story-body"><p class="standfirst"><strong>AI-assisted software security verification via secure multi-agent architectures</strong>. This is my proposed master’s direction for Fall 2027, subject to supervisor guidance.</p>
+<div class="paired proposal-layout"><div class="rail"><div class="note tint"><h3>The questions I would test</h3><p>The study starts with the permission checks I encountered in production software.</p></div><ol class="sequence"><li><h3>Finding missed checks</h3><p>Can specialised reviewers find missing authorisation checks, cross-tenant data exposure and unsafe defaults that ordinary static analysis misses?</p></li><li><h3>Limiting the reviewers</h3><p>How effectively do scoped capabilities, read-only access and preview contracts restrict a reviewer when untrusted text tries to change its instructions?</p></li><li><h3>Measuring the cost</h3><p>Can model routing and structured findings reduce false positives, response time and token costs enough to fit continuous integration?</p></li></ol></div><div class="rail"><div class="note "><h3>My research plan</h3><p>I would compare the prototype with existing review tools using the same code changes.</p></div><ul class="points"><li><strong>Foundations</strong> Study formal verification, distributed systems, secure development and empirical methods.</li><li><strong>Literature review</strong> Compare work on AI-written code, prompt injection, verification and agent permissions.</li><li><strong>Prototype</strong> Build a scoped review team and measure precision, recall, isolation, latency and cost.</li><li><strong>Validation</strong> Test on open-source projects, write the thesis, seek peer review and release reproducible tools.</li></ul></div></div>
+<div class="print-only"><div class="book-contact"><div><strong>Hamzah Ahmad</strong><span>Islamabad, Pakistan · BS Artificial Intelligence, FAST-NUCES</span>
+    <a href="mailto:hamzahahmad2000@gmail.com">hamzahahmad2000@gmail.com</a> · <a href="tel:+923242999595">+92 324 2999595</a>
+    <nav><a href="https://github.com/HamzahAhmad2000">GitHub</a> <a href="https://www.linkedin.com/in/hamzah-ahmad-46a553247/">LinkedIn</a> <a href="https://www.proceedings.com/content/082/082173webtoc.pdf#page=17">ICMI listing</a> <a href="https://routop.ai">RoutOP</a> <a href="https://closebuddy.nl">Close Buddy</a></nav>
+  </div><span class="continued">To be continued…</span></div></div></div>
+        
+      </section>
+      <nav class="reader-end" aria-label="Other formats">
+        <a href="comic.html#p16"><svg class="icon icon-book" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4c3-1 7-.5 10 2 3-2.5 7-3 10-2v15c-3-1-7-.5-10 1.5C9 18.5 5 18 2 19ZM12 6v14"/></svg> Read the comic</a>
+        <a href="Hamzah_Ahmad_Graduate_Portfolio_2027.pdf#page=16"><svg class="icon icon-paper" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></svg> Open PDF on page 16</a>
+      </nav>
+      </div>
+    </article>
+    <nav class="more-stories" aria-label="Other stories">
+    <a href="fact.html" rel="prev"><img src="assets/art/fact.webp" alt="" loading="lazy" decoding="async"><span>Previous story<strong>FACT++</strong></span></a>
+    <a class="index-return" href="index.html#research"><svg class="icon icon-grid" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>research</a>
+    <a href="routop.html" rel="next"><span>Next story<strong>RoutOP</strong></span><img src="assets/art/routop.webp" alt="" loading="lazy" decoding="async"></a>
+  </nav>
+  </main><footer id="contact" class="wrap contact">
+    <div class="sunset bordered">
+      <img src="assets/art/city.webp" alt="Faisal Mosque and the Margalla Hills at sunset in Islamabad, drawn in comic inks." loading="lazy" decoding="async">
+      <div class="contact-note">
+        <h2>Let’s talk!<svg class="shouts" viewBox="0 0 62 47" aria-hidden="true"><path fill="currentColor" d="m19 26 5-26 9 2-10 24ZM31 31 50 6l7 7-24 20ZM38 38l24-8-1 10-23 1Z"/></svg></h2>
+        <div class="address"><a href="mailto:hamzahahmad2000@gmail.com">hamzahahmad2000@gmail.com</a>
+          <button class="js-only copy" data-copy="hamzahahmad2000@gmail.com" aria-label="Copy email address" title="Copy email"><svg class="icon icon-copy" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="1"/><path d="M6 15H3V3h12v3"/></svg></button><span class="copy-feedback" role="status"></span>
+        </div>
+        <div class="contact-list">
+          <a href="https://github.com/HamzahAhmad2000"><svg class="icon icon-github" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.57.1.78-.25.78-.55v-2.18c-3.19.7-3.86-1.36-3.86-1.36-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.25.72-1.54-2.54-.28-5.21-1.27-5.21-5.65 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.45.12-3.03 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.23 2.74.11 3.03a4.48 4.48 0 0 1 1.19 3.09c0 4.39-2.68 5.36-5.23 5.65.41.35.78 1.05.78 2.12v3.18c0 .3.2.66.8.55A11.4 11.4 0 0 0 12 .8Z"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/hamzah-ahmad-46a553247/"><svg class="icon icon-linkedin" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.5 1.8h17a1.7 1.7 0 0 1 1.7 1.7v17a1.7 1.7 0 0 1-1.7 1.7h-17a1.7 1.7 0 0 1-1.7-1.7v-17a1.7 1.7 0 0 1 1.7-1.7ZM6.8 8.3a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 1 0 0 3.6Zm-1.5 1.4H8.4v9.6H5.3Zm5 0h3v1.4c.6-1 1.6-1.7 3.1-1.7 3.2 0 3.6 2.3 3.6 4.8v5.1h-3v-4.5c0-1.1 0-2.6-1.7-2.6-1.7 0-1.9 1.3-1.9 2.6v4.5h-3.1Z"/></svg>LinkedIn</a>
+          <a href="tel:+923242999595"><svg class="icon icon-phone" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 3 4-.4 2 5.3-2.3 2.4c1.2 2.7 3.6 5 6.2 6.1l2.4-2.3 5 1.8-.1 4.2C11.8 25.7-1 10.7 4 3Z"/></svg>+92 324 2999595</a>
+        </div>
+      </div>
+      <span class="continued">To be continued…</span>
+    </div>
+    <div class="credits"><a href="#home" class="brand" aria-label="HA! Back to top"><span class="logo" aria-hidden="true">HA<span>!</span></span></a>
+      <span>Hamzah Ahmad · Islamabad, Pakistan</span>
+      <button class="motion js-only" aria-pressed="true"><svg class="icon icon-motion" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11M6 12h14M2 18h7"/></svg><span>Motion on</span></button>
+      <a class="top" href="#home">Back to top</a>
+    </div>
+  </footer><dialog class="viewer" aria-labelledby="viewer-caption">
+    <div class="viewer-head">
+      <span class="viewer-count"></span>
+      <button type="button" data-action="zoom" aria-label="Zoom in"><svg class="icon icon-zoom" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg><svg class="icon icon-fit" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg></button>
+      <button type="button" data-action="close" aria-label="Close gallery"><svg class="icon icon-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+    <div class="viewport"><img alt=""></div>
+    <div class="viewer-caption">
+      <button type="button" data-action="prev" aria-label="Previous image"><svg class="icon icon-left" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <p id="viewer-caption"></p>
+      <button type="button" data-action="next" aria-label="Next image"><svg class="icon icon-right" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </dialog><script src="assets/reader.js" defer></script>
+</body>
+</html>

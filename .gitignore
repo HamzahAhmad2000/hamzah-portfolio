@@ -2,5 +2,6 @@ node_modules/
 .venv/
 __pycache__/
 .build/
+.vercel/
 *.log
 .DS_Store

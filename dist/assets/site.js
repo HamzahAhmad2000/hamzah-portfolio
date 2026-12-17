@@ -122,4 +122,12 @@
     clearTimeout(timeout)
     timeout = setTimeout(()=>status.textContent='',2400)
   })
+
+  for (const link of all('a[href="#home"]')) {
+    link.addEventListener('click', e => {
+      e.preventDefault()
+      window.scrollTo({ top: 0, behavior: motion() ? 'smooth' : 'auto' })
+      if (location.hash) try { history.replaceState(history.state, '', location.pathname + location.search) } catch {}
+    })
+  }
 })()

@@ -21,7 +21,7 @@ export function html(title, description, body, kind='home') {
 <script src="assets/motion.js" defer></script>
 <script src="assets/site.js" defer></script>
 </head>
-<body class="${kind}">
+<body class="${kind}" id="home">
 <a class="skip" href="#main">Skip to content</a>
 ${body}
 </body>
@@ -31,7 +31,7 @@ ${body}
 export function header(active='home') {
   const story = active !== 'home'
   const prefix = story ? 'index.html' : ''
-  return `<header class="site-hd" id="home"><div class="inner wrap">
+  return `<header class="site-hd"><div class="inner wrap">
     <a class="brand" href="${prefix}#home" aria-label="HA! Hamzah Ahmad home">${logo}</a>
     <nav id="navigation" aria-label="Portfolio">
       ${['home', 'projects','research','about','contact'].map(id =>

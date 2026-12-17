@@ -64,8 +64,8 @@ export const chapters = [
     id: 'security', name: 'Security engineering', section: 'research', art: 'security',
     topic: 'Practice & proposed research', pages: [16, 17, 20], tint: '#fe8b75', caption: 'Security operations and verification',
     lead: 'An assistant that reviews code needs access to the systems it checks. My proposed master’s research asks how to give it enough access to help and how to test that limit.',
-    summary: 'From alert investigations and automation to a proposed master’s project on permission limits for AI code reviewers.',
-    tags: ['Sanwa Comtec', 'TryHackMe', 'Secure SDLC', 'Multi-agent systems'],
+    summary: 'From alert investigations and AWS cloud security to a proposed master’s project on permission limits for AI code reviewers.',
+    tags: ['Sanwa Comtec', 'AWS Security', 'TryHackMe', 'Secure SDLC'],
   },
 ]
 
@@ -74,14 +74,14 @@ export const timeline = [
   ['2021–25', 'BS in Artificial Intelligence', 'At FAST-NUCES Islamabad, I built RideMatch and researched computer vision. I graduated with a CGPA of 3.21/4.00.'],
   ['April 2025', 'Publishing FACT++', 'I co-authored FACT++ at IEEE ICMI 2025. I trained and compared models that identify actions in first-person video.'],
   ['Jan 2025–26', 'Galvan AI Solutions', 'I led full-stack and AI development on RoutOP, Close Buddy and Eclipseer, from interfaces to cloud deployment.'],
-  ['Present', 'Southeast Business Group', 'Assigned to Sanwa Comtec as a software engineer, I work on security integrations, incident analysis and automation.'],
+  ['Present', 'Southeast Business Group', 'Assigned to Sanwa Comtec as a software engineer, I work on security integrations, incident analysis and AWS cloud security.'],
 ]
 
 export const stacks = [
   ['Software', 'Python, TypeScript, C++, Flask, FastAPI, Next.js 16, React 19, React Native, Expo and Node.js'],
   ['AI and vision', 'PyTorch, MediaPipe, transformers, MCP, multi-agent systems, OpenAI Realtime, Deepgram and OpenRouter'],
   ['Infrastructure', 'Google Cloud Run, AWS EC2, RDS, S3, Supabase, Postgres, Redis, Celery, Docker, WebSockets, Prometheus and Grafana'],
-  ['Security', 'Role-based access control, SSO, MFA, passkeys, signed tokens and audit logs'],
+  ['Security', 'AWS CloudWatch, CloudTrail, Security Hub, GuardDuty, RBAC, SSO, MFA and audit logs'],
 ]
 export const proposal = 'AI-assisted software security verification via secure multi-agent architectures'
 export const publication = 'FACT++: Multi-Stage Hand Keypoint Fusion for Enhanced Egocentric Action Segmentation'

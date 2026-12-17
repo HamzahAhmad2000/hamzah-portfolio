@@ -232,7 +232,7 @@ story(16,'operations','From an alert to its cause',
   line('Southeast Business Group','Assigned to Sanwa Comtec','Three TryHackMe learning paths','130 h 02 min of coursework'),
   strip(
     note('StrikeReady', 'I trace events from a security tool through the integration that raises an alert. Recreating events in a controlled test environment helps me check which step a remediation playbook should address.'),
-    note('Fortra Automate', 'Supporting automation users led me to build a Python and BeautifulSoup indexer. It collected 488 Japanese knowledge articles into structured CSV and JSON files for easier lookup.'),
+    note('AWS cloud security', 'I work with AWS CloudWatch, CloudTrail, Security Hub and GuardDuty to collect logs, trace API activity, review security posture findings and investigate threat alerts across cloud workloads.'),
     note('JanusCyber', 'Exposure to IoT and operational technology protection brought me back to the operating system, network and device behaviours behind each alert.')
   ),
   gallery('certificates',

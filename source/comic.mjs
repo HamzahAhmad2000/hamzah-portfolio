@@ -18,7 +18,7 @@ const summaries = {
   13: 'How do you suggest a travel companion to a new student who’s never shared a ride? We started with their interests.',
   14: 'In a kitchen video, the room may barely change while a hand reaches, grasps and pours. Could hand positions tell those actions apart?',
   15: 'Our model got more individual frames right. It still struggled to tell exactly where one action ended and the next began.',
-  16: 'At Sanwa Comtec I trace alerts back to their source. I also built a search index for 488 Japanese support articles.',
+  16: 'At Sanwa Comtec I trace alerts back to their source and work with AWS CloudWatch, CloudTrail, Security Hub and GuardDuty.',
   17: 'A user loses permission halfway through a session. Which parts of the system know about the change?',
   18: 'I soldered a camera to a controller, built a game you could play by waving a hand, and made an attendance logger.',
   19: 'A soccer match changes the week’s training. A family meal changes the shopping list. I wanted an app that could handle both.',
